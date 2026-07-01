@@ -1,0 +1,12 @@
+# Secrets (keep .env.example tracked)
+.env
+!.env.example
+*.pem
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+.python-version
+
+.DS_Store
